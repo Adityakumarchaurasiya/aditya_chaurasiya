@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Automatically updated during npm run build if VITE_SITE_URL is set
+Sitemap: https://YOUR_VERIFIED_DOMAIN.com/sitemap.xml

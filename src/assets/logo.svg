@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#38bdf8" />
+  <path d="M16 7L24 25H20.2L18.5 21H13.5L11.8 25H8L16 7ZM14.6 18H17.4L16 14.3L14.6 18Z" fill="#0f172a" />
+  <text x="42" y="22" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Aditya</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <rect width="480" height="600" rx="24" fill="#FAF8F5" />
+  <rect x="16" y="16" width="448" height="568" rx="18" stroke="#E5E7EB" stroke-width="2" />
+  <circle cx="240" cy="210" r="84" fill="#FFF7ED" stroke="#EA580C" stroke-width="2.5" />
+  <path
+    d="M112 480C112 409.3 169.3 352 240 352C310.7 352 368 409.3 368 480"
+    stroke="#EA580C"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <text
+    x="240"
+    y="538"
+    text-anchor="middle"
+    fill="#6B7280"
+    font-family="monospace"
+    font-size="13"
+  >
+    Aditya Kumar · Portrait Placeholder
+  </text>
+</svg>

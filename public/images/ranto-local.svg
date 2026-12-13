@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#FAF8F5" />
+  <rect x="48" y="42" width="704" height="366" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2" />
+  <rect x="80" y="80" width="640" height="48" rx="24" fill="#FAF8F5" stroke="#E5E7EB" />
+  <circle cx="110" cy="104" r="9" fill="#EA580C" />
+  <rect x="132" y="98" width="240" height="12" rx="4" fill="#E5E7EB" />
+  <rect x="80" y="150" width="340" height="204" rx="12" fill="#FFF7ED" stroke="#FED7AA" />
+  <circle cx="250" cy="240" r="24" fill="#EA580C" fill-opacity="0.18" />
+  <circle cx="250" cy="240" r="9" fill="#EA580C" />
+  <rect x="444" y="150" width="276" height="94" rx="12" fill="#FFFFFF" stroke="#E5E7EB" />
+  <rect x="444" y="260" width="276" height="94" rx="12" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="80" y="388" fill="#6B7280" font-family="monospace" font-size="13">Ranto Local — Local Business Discovery (In Development)</text>
+</svg>
