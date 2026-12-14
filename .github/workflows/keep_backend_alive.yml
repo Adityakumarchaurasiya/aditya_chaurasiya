@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Ping website
         run: |
-          for url in https://www.rantoai.me https://ranto-ai.onrender.com; do
+          for url in https://www.adityachaurasiya.cv https://aditya-chaurasiya-1.onrender.com/; do
             code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 "$url")
             echo "$url -> HTTP $code"
             if [ "$code" -lt 200 ] || [ "$code" -ge 400 ]; then
