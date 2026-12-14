@@ -10,11 +10,12 @@ export default function SEO({
   description,
   keywords,
   path = '/',
+  canonicalPath,
   includeOrganizationSchema = false,
 }) {
   const routeMeta = seoRoutes[path] || {};
   const fullTitle =
-    path === '/' && routeMeta.title
+    (path === '/' || path === '/home') && routeMeta.title
       ? routeMeta.title
       : title
       ? `${title} | ${siteProfile.name} (${siteProfile.fullName})`
@@ -28,14 +29,18 @@ export default function SEO({
     'Aditya Kumar, Aditya Kumar Chaurasiya, React.js Developer, Frontend Developer, Backend Developer, Full-Stack Web Developer, AI Developer, AI Agent Developer, Founder of Ranto AI';
 
   const baseUrl = siteProfile.siteUrl ? siteProfile.siteUrl.replace(/\/$/, '') : '';
-  const canonicalUrl = baseUrl ? `${baseUrl}${path}` : null;
-  const ogImage = baseUrl ? `${baseUrl}/images/resumeiq.svg` : undefined;
+  const effectiveCanonicalPath = canonicalPath || routeMeta.canonicalPath || path;
+  const canonicalUrl = baseUrl ? `${baseUrl}${effectiveCanonicalPath}` : null;
+  const ogImage =
+    siteProfile.ogImageUrl ||
+    (baseUrl ? `${baseUrl}/images/resumeiq.png` : undefined);
 
   const personSchema = {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: siteProfile.fullName,
     alternateName: [siteProfile.name, 'Aditya Kumar Chaurasiya'],
+    image: ogImage,
     jobTitle:
       'Full-Stack Web Developer, React.js Developer, AI Agent Developer & Founder of Ranto AI',
     description: metaDescription,
@@ -75,9 +80,9 @@ export default function SEO({
     ? {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: `${siteProfile.fullName} Portfolio`,
-        alternateName: `${siteProfile.name} Portfolio`,
-        url: baseUrl,
+        name: siteProfile.fullName,
+        alternateName: [siteProfile.name, `${siteProfile.name} Portfolio`],
+        url: `${baseUrl}/`,
         author: {
           '@type': 'Person',
           name: siteProfile.fullName,
@@ -86,10 +91,10 @@ export default function SEO({
     : null;
 
   const breadcrumbItems =
-    path === '/'
-      ? [{ '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl || '/' }]
+    path === '/' || path === '/home'
+      ? [{ '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl ? `${baseUrl}/` : '/' }]
       : [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl || '/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl ? `${baseUrl}/` : '/' },
           {
             '@type': 'ListItem',
             position: 2,
@@ -134,7 +139,7 @@ export default function SEO({
       {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
 
       <meta property="og:type" content="website" />
-      <meta property="og:site_name" content={`${siteProfile.fullName} Portfolio`} />
+      <meta property="og:site_name" content={siteProfile.fullName} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={metaDescription} />
       {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}

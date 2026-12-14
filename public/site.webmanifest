@@ -1,0 +1,20 @@
+{
+  "name": "Aditya Kumar Chaurasiya — Portfolio",
+  "short_name": "Aditya Kumar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "https://github.com/Adityakumarchaurasiya.png?size=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://github.com/Adityakumarchaurasiya.png?size=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

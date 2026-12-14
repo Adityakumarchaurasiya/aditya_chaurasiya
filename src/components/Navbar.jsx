@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { siteProfile } from '../data/profile';
 import Button from './Button';
 
@@ -19,6 +19,7 @@ const NAV_LINKS = [
  */
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-sm">
@@ -38,11 +39,12 @@ export default function Navbar() {
               key={item.to}
               to={item.to}
               end={item.to === '/'}
-              className={({ isActive }) =>
-                `text-sm font-medium transition-colors ${
-                  isActive ? 'text-accent' : 'text-muted hover:text-ink'
-                }`
-              }
+              className={({ isActive }) => {
+                const active = isActive || (item.to === '/' && pathname === '/home');
+                return `text-sm font-medium transition-colors ${
+                  active ? 'text-accent' : 'text-muted hover:text-ink'
+                }`;
+              }}
             >
               {item.label}
             </NavLink>
@@ -78,13 +80,14 @@ export default function Navbar() {
                 to={item.to}
                 end={item.to === '/'}
                 onClick={() => setMenuOpen(false)}
-                className={({ isActive }) =>
-                  `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    isActive
+                className={({ isActive }) => {
+                  const active = isActive || (item.to === '/' && pathname === '/home');
+                  return `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                    active
                       ? 'bg-accent-soft text-accent'
                       : 'text-muted hover:bg-surface hover:text-ink'
-                  }`
-                }
+                  }`;
+                }}
               >
                 {item.label}
               </NavLink>

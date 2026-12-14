@@ -8,6 +8,16 @@ export const seoRoutes = {
       'Aditya Kumar, Aditya Kumar Chaurasiya, React.js Developer, Frontend Developer, Backend Developer, Full-Stack Web Developer, AI Developer, AI Agent Developer, Generative AI Developer, Founder of Ranto AI, RantoAI',
     schemaType: 'ProfilePage',
   },
+  '/home': {
+    title:
+      'Home — Aditya Kumar (Aditya Kumar Chaurasiya) | Full-Stack Web, AI Agent Developer & Founder of Ranto AI',
+    description:
+      'Official home page of Aditya Kumar Chaurasiya — Full-Stack Web Developer, React.js Frontend & Node.js Backend Developer, AI & AI Agent Developer (RAG, LangChain, LangGraph), and Founder of Ranto AI.',
+    keywords:
+      'Aditya Kumar, Aditya Kumar Chaurasiya, Home, React.js Developer, Frontend Developer, Backend Developer, Full-Stack Web Developer, AI Developer, AI Agent Developer, Founder of Ranto AI, RantoAI',
+    schemaType: 'ProfilePage',
+    canonicalPath: '/',
+  },
   '/about': {
     title: 'About Aditya Kumar Chaurasiya — Full-Stack & AI Developer',
     description:

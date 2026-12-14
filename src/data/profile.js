@@ -8,12 +8,18 @@ export const siteProfile = {
   availabilityStatus:
     'Open to Full-Time Opportunities & Software Development Roles',
   email: import.meta.env.VITE_CONTACT_EMAIL || 'adityakumar583ak@gmail.com',
-  siteUrl: import.meta.env.VITE_SITE_URL || '',
+  siteUrl: import.meta.env.VITE_SITE_URL || 'https://adityachaurasiya.cv',
   github: 'https://github.com/Adityakumarchaurasiya',
   linkedin: 'https://www.linkedin.com/in/aditya-chaurasia/',
   rantoAiUrl: 'https://www.rantoai.me',
   rantoLogoUrl: 'https://www.rantoai.me/logo-icon.png',
   rantoOgImageUrl: 'https://www.rantoai.me/og-image.png',
+  iconUrl:
+    import.meta.env.VITE_ICON_URL ||
+    'https://github.com/Adityakumarchaurasiya.png?size=192',
+  ogImageUrl:
+    import.meta.env.VITE_OG_IMAGE_URL ||
+    'https://github.com/Adityakumarchaurasiya.png?size=512',
   portraitUrl:
     import.meta.env.VITE_PORTRAIT_URL || '/images/aditya-portrait.jpg',
   portraitFallback: 'https://github.com/Adityakumarchaurasiya.png',

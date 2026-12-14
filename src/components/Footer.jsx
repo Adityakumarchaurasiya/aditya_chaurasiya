@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { siteProfile } from '../data/profile';
 
 const FOOTER_NAV = [
+  { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Skills', to: '/skills' },
   { label: 'Projects', to: '/projects' },

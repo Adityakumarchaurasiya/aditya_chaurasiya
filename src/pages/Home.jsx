@@ -1,5 +1,5 @@
 import { ArrowRight, Code2, Download, Rocket } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Button from '../components/Button';
 import MotionSection from '../components/MotionSection';
 import ProjectCard from '../components/ProjectCard';
@@ -13,14 +13,17 @@ import { projects } from '../data/projects';
  * and subtle portrait background composition.
  */
 export default function Home() {
+  const { pathname } = useLocation();
   const featuredProjects = projects.filter((project) => project.featured);
+  const currentPath = pathname === '/home' ? '/home' : '/';
 
   return (
     <>
       <SEO
         title="Home"
-        description="Aditya Kumar — Software Developer, Generative AI Developer, and Founder of Ranto AI. Building Digital Products. Solving Real-World Problems."
-        path="/"
+        description="Aditya Kumar (Aditya Kumar Chaurasiya) — Full-Stack Web Developer, Generative AI Developer, and Founder of Ranto AI. Building Digital Products. Solving Real-World Problems."
+        path={currentPath}
+        canonicalPath="/"
         includeOrganizationSchema
       />
 
